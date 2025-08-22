@@ -13,11 +13,11 @@ import json
 import re
 
 # ===== HARDCODED CONFIGURATION =====
-YOUTUBE_URL = "https://www.youtube.com/watch?v=Lp9a6ex7RJQ&t=1s&ab_channel=AFL"
+YOUTUBE_URL = "https://www.youtube.com/watch?v=Lp9a6ex7RJQ&t=1s&ab_channel=AF" # replace with youtube URL  you want to downlaod the clip from
 
 # Timestamps in HH:MM:SS or MM:SS or SS format (supports decimals)
-START_TIME = "00:00:10"    # 10 seconds
-END_TIME = "00:00:15"      # 15 seconds
+START_TIME = "00:00:10"    # Change the start time from where you want the clip to start from 
+END_TIME = "00:00:15"      # Change the start time from where you want the clip to start from 
 
 # Alternative examples (uncomment to use):
 # START_TIME = "00:01:23.5"  # 1 minute 23.5 seconds
